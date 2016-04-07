@@ -1,0 +1,2 @@
+Den här applikationen eller webbsidan är huvudsakligen riktad till butiker/kiosker som behöver storhandla och hålla koll på alla varor som måste köpas in.
+Ägare, inköps ansvarig och vanliga anställda är dem som kommer att använda appen. Den kommer att vara synkad så att flera personer kan vara kopplade till samma To-do List, ungefär som google document.

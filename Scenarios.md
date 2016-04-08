@@ -5,4 +5,5 @@ Det fina med sidan är att man skriver i 2 kolumner. Den ena innehåller produkt
 Karl Karlsson vill skriva ut sin lista för att han inte äger en mobil. Han trycker på skriva ut knappen som ligger bredvid spara knappen och skriver ut pappret.
 
 **Scenario 3**
-Lars Larsson vill se vad Karl Karlsson ska köpa in och surfar in på sidan 
+Lars Larsson vill se vad Karl Karlsson ska köpa in och surfar in på sidan, han loggar in och eftersom att Karl och Lars har synkat listan kan bägge 2 läsa och redigera den. Lars läser listan och inser att Karl har glömt att skriva ned banan.
+Lars skriver banan och 3. Han trycker sedan på spara.

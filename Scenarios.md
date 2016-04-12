@@ -7,3 +7,6 @@ Karl Karlsson vill skriva ut sin lista för att han inte äger en mobil. Han try
 **Scenario 3**
 Lars Larsson vill se vad Karl Karlsson ska köpa in och surfar in på sidan, han loggar in och eftersom att Karl och Lars har synkat listan kan bägge 2 läsa och redigera den. Lars läser listan och inser att Karl har glömt att skriva ned banan.
 Lars skriver banan och 3. Han trycker sedan på spara.
+
+**Scenario 4**
+karl Karlsson tar bort banan och 3 i listorna genom att trycka på raden där det står banan och 3. När man trycker på saken i den raden markeras den och han kan då ta bort den genom att trycka delete.
